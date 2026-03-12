@@ -1,6 +1,6 @@
 # Code of Conduct
 
-[Home](./Home.md) | [To Developer](./To-Developer.md) | [Setup](./Setup.md) | [Deployment](./Deployment.md) | [Architecture](./Architecture.md)
+[Home](https://github.com/haoxiang-xu/PuPu/wiki/Home) | [To Developer](https://github.com/haoxiang-xu/PuPu/wiki/To-Developer) | [Setup](https://github.com/haoxiang-xu/PuPu/wiki/Setup) | [Deployment](https://github.com/haoxiang-xu/PuPu/wiki/Deployment) | [Architecture](https://github.com/haoxiang-xu/PuPu/wiki/Architecture)
 
 This page is a lightweight contribution norm for PuPu engineering work. It is not a formal standalone community governance policy. The purpose is to keep collaboration direct, respectful, and technically disciplined.
 

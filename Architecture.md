@@ -1,6 +1,6 @@
 # Architecture
 
-[Home](./Home.md) | [To Developer](./To-Developer.md) | [Setup](./Setup.md) | [Deployment](./Deployment.md) | [Architecture - Mini UI](./Architecture-Mini-UI.md) | [Architecture - Miso](./Architecture-Miso.md) | [Architecture - PuPu](./Architecture-PuPu.md)
+[Home](https://github.com/haoxiang-xu/PuPu/wiki/Home) | [To Developer](https://github.com/haoxiang-xu/PuPu/wiki/To-Developer) | [Setup](https://github.com/haoxiang-xu/PuPu/wiki/Setup) | [Deployment](https://github.com/haoxiang-xu/PuPu/wiki/Deployment) | [Architecture - Mini UI](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-Mini-UI) | [Architecture - Miso](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-Miso) | [Architecture - PuPu](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-PuPu)
 
 This page is the top-level map. It is intentionally shallow. Read the sub-pages before changing one layer in isolation.
 
@@ -67,6 +67,6 @@ sequenceDiagram
 
 ## Read Next
 
-- [Architecture - Mini UI](./Architecture-Mini-UI.md)
-- [Architecture - Miso](./Architecture-Miso.md)
-- [Architecture - PuPu](./Architecture-PuPu.md)
+- [Architecture - Mini UI](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-Mini-UI)
+- [Architecture - Miso](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-Miso)
+- [Architecture - PuPu](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-PuPu)

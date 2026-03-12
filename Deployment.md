@@ -1,6 +1,6 @@
 # Deployment
 
-[Home](./Home.md) | [To Developer](./To-Developer.md) | [Setup](./Setup.md) | [Architecture](./Architecture.md)
+[Home](https://github.com/haoxiang-xu/PuPu/wiki/Home) | [To Developer](https://github.com/haoxiang-xu/PuPu/wiki/To-Developer) | [Setup](https://github.com/haoxiang-xu/PuPu/wiki/Setup) | [Architecture](https://github.com/haoxiang-xu/PuPu/wiki/Architecture)
 
 Build on the target operating system. PuPu packages Electron plus a platform-specific Miso sidecar, so you should not assume one host can produce production-ready artifacts for every other host.
 

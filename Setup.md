@@ -1,6 +1,6 @@
 # Setup
 
-[Home](./Home.md) | [To Developer](./To-Developer.md) | [Deployment](./Deployment.md) | [Architecture](./Architecture.md)
+[Home](https://github.com/haoxiang-xu/PuPu/wiki/Home) | [To Developer](https://github.com/haoxiang-xu/PuPu/wiki/To-Developer) | [Deployment](https://github.com/haoxiang-xu/PuPu/wiki/Deployment) | [Architecture](https://github.com/haoxiang-xu/PuPu/wiki/Architecture)
 
 This page covers the development setup only. User-facing installers and release downloads stay in the main `README.md`.
 

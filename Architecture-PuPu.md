@@ -1,6 +1,6 @@
 # Architecture - PuPu
 
-[Home](./Home.md) | [Architecture](./Architecture.md) | [Architecture - Mini UI](./Architecture-Mini-UI.md) | [Architecture - Miso](./Architecture-Miso.md)
+[Home](https://github.com/haoxiang-xu/PuPu/wiki/Home) | [Architecture](https://github.com/haoxiang-xu/PuPu/wiki/Architecture) | [Architecture - Mini UI](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-Mini-UI) | [Architecture - Miso](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-Miso)
 
 This page covers the product layer that turns Mini UI plus Electron plus Miso into the PuPu application.
 

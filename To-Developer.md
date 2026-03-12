@@ -1,6 +1,6 @@
 # To Developer
 
-[Home](./Home.md) | [Setup](./Setup.md) | [Deployment](./Deployment.md) | [Architecture](./Architecture.md) | [Code of Conduct](./Code-of-Conduct.md)
+[Home](https://github.com/haoxiang-xu/PuPu/wiki/Home) | [Setup](https://github.com/haoxiang-xu/PuPu/wiki/Setup) | [Deployment](https://github.com/haoxiang-xu/PuPu/wiki/Deployment) | [Architecture](https://github.com/haoxiang-xu/PuPu/wiki/Architecture) | [Code of Conduct](https://github.com/haoxiang-xu/PuPu/wiki/Code-of-Conduct)
 
 This wiki is for contributors working on the PuPu codebase. It does not repeat end-user installation instructions from the public README. The goal here is to help you understand the development environment, the process boundaries, and the conventions that keep the app maintainable.
 
@@ -16,13 +16,13 @@ Think about the repo in that order. UI primitives live in `Mini UI`, product beh
 
 ## Recommended Reading Order
 
-1. [Setup](./Setup.md) to get the local environment working.
-2. [Architecture](./Architecture.md) to understand the renderer, preload, main-process, and sidecar boundary.
-3. [Architecture - Mini UI](./Architecture-Mini-UI.md) before changing shared UI primitives.
-4. [Architecture - PuPu](./Architecture-PuPu.md) before changing pages, settings, storage, or renderer APIs.
-5. [Architecture - Miso](./Architecture-Miso.md) before changing streaming, memory, toolkits, or sidecar startup behavior.
-6. [Deployment](./Deployment.md) before building release artifacts.
-7. [Code of Conduct](./Code-of-Conduct.md) before opening a PR.
+1. [Setup](https://github.com/haoxiang-xu/PuPu/wiki/Setup) to get the local environment working.
+2. [Architecture](https://github.com/haoxiang-xu/PuPu/wiki/Architecture) to understand the renderer, preload, main-process, and sidecar boundary.
+3. [Architecture - Mini UI](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-Mini-UI) before changing shared UI primitives.
+4. [Architecture - PuPu](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-PuPu) before changing pages, settings, storage, or renderer APIs.
+5. [Architecture - Miso](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-Miso) before changing streaming, memory, toolkits, or sidecar startup behavior.
+6. [Deployment](https://github.com/haoxiang-xu/PuPu/wiki/Deployment) before building release artifacts.
+7. [Code of Conduct](https://github.com/haoxiang-xu/PuPu/wiki/Code-of-Conduct) before opening a PR.
 
 ## Repo Map
 

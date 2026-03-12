@@ -1,6 +1,6 @@
 # Architecture - Mini UI
 
-[Home](./Home.md) | [Architecture](./Architecture.md) | [Architecture - Miso](./Architecture-Miso.md) | [Architecture - PuPu](./Architecture-PuPu.md)
+[Home](https://github.com/haoxiang-xu/PuPu/wiki/Home) | [Architecture](https://github.com/haoxiang-xu/PuPu/wiki/Architecture) | [Architecture - Miso](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-Miso) | [Architecture - PuPu](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-PuPu)
 
 Mini UI is the in-repo UI foundation for PuPu. It is not a separately versioned npm package. It exists to provide shared primitives, local theme tokens, and a few runtime adapters that make the renderer behave consistently in Electron and in the browser demo route.
 

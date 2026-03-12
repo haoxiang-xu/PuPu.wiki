@@ -1,6 +1,6 @@
 # Architecture - Miso
 
-[Home](./Home.md) | [Architecture](./Architecture.md) | [Architecture - Mini UI](./Architecture-Mini-UI.md) | [Architecture - PuPu](./Architecture-PuPu.md)
+[Home](https://github.com/haoxiang-xu/PuPu/wiki/Home) | [Architecture](https://github.com/haoxiang-xu/PuPu/wiki/Architecture) | [Architecture - Mini UI](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-Mini-UI) | [Architecture - PuPu](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-PuPu)
 
 Miso is the local Python sidecar process that PuPu launches from Electron main. It is not a remote backend. PuPu uses it for chat streaming, toolkits, model catalog data, memory, and workspace-aware execution.
 

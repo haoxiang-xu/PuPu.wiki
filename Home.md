@@ -6,23 +6,23 @@ Current repo note: `package.json` is `0.1.1`, while older release text in `READM
 
 ## Start Here
 
-- [To Developer](./To-Developer.md)
-- [Setup](./Setup.md)
-- [Deployment](./Deployment.md)
-- [Architecture](./Architecture.md)
-- [Code of Conduct](./Code-of-Conduct.md)
+- [To Developer](https://github.com/haoxiang-xu/PuPu/wiki/To-Developer)
+- [Setup](https://github.com/haoxiang-xu/PuPu/wiki/Setup)
+- [Deployment](https://github.com/haoxiang-xu/PuPu/wiki/Deployment)
+- [Architecture](https://github.com/haoxiang-xu/PuPu/wiki/Architecture)
+- [Code of Conduct](https://github.com/haoxiang-xu/PuPu/wiki/Code-of-Conduct)
 
 ## Recommended Reading Order
 
-1. Read [To Developer](./To-Developer.md) for the repo map and the three-layer mental model.
-2. Read [Setup](./Setup.md) before opening the app locally.
-3. Read [Architecture](./Architecture.md) before changing renderer, bridge, or sidecar behavior.
-4. Read [Deployment](./Deployment.md) before building installers or release artifacts.
-5. Read [Code of Conduct](./Code-of-Conduct.md) before opening a PR.
+1. Read [To Developer](https://github.com/haoxiang-xu/PuPu/wiki/To-Developer) for the repo map and the three-layer mental model.
+2. Read [Setup](https://github.com/haoxiang-xu/PuPu/wiki/Setup) before opening the app locally.
+3. Read [Architecture](https://github.com/haoxiang-xu/PuPu/wiki/Architecture) before changing renderer, bridge, or sidecar behavior.
+4. Read [Deployment](https://github.com/haoxiang-xu/PuPu/wiki/Deployment) before building installers or release artifacts.
+5. Read [Code of Conduct](https://github.com/haoxiang-xu/PuPu/wiki/Code-of-Conduct) before opening a PR.
 
 ## Architecture Pages
 
-- [Architecture Overview](./Architecture.md)
-- [Architecture - Mini UI](./Architecture-Mini-UI.md)
-- [Architecture - Miso](./Architecture-Miso.md)
-- [Architecture - PuPu](./Architecture-PuPu.md)
+- [Architecture Overview](https://github.com/haoxiang-xu/PuPu/wiki/Architecture)
+- [Architecture - Mini UI](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-Mini-UI)
+- [Architecture - Miso](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-Miso)
+- [Architecture - PuPu](https://github.com/haoxiang-xu/PuPu/wiki/Architecture-PuPu)
