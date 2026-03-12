@@ -26,4 +26,3 @@ Current repo note: `package.json` is `0.1.1`, while older release text in `READM
 - [Architecture - Mini UI](./Architecture-Mini-UI.md)
 - [Architecture - Miso](./Architecture-Miso.md)
 - [Architecture - PuPu](./Architecture-PuPu.md)
-
